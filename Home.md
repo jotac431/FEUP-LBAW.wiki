@@ -4,7 +4,7 @@ Newtify aims to bring an innovative news system to the market, whose content is 
 
 ## Project Components
 
-![Diagram identifying actors and their relationships](wiki/actors.png)
+![Diagram identifying actors and their relationships](actors.png)
 
 * [ER: Requirements Specification](er)
 * [EBD: Database Specification](ebd)
