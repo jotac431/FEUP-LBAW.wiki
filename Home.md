@@ -4,8 +4,6 @@ Newtify aims to bring an innovative news system to the market, whose content is 
 
 ## Project Components
 
-![](actors.png)
-
 * [ER: Requirements Specification](er.md)
 * [EBD: Database Specification](ebd)
 * [EAP: Architecture Specification and Prototype](eap)
