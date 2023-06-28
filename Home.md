@@ -6,7 +6,7 @@ Newtify aims to bring an innovative news system to the market, whose content is 
 
 ![Diagram identifying actors and their relationships](actors.png)
 
-* [ER: Requirements Specification](er)
+* [ER: Requirements Specification](er.md)
 * [EBD: Database Specification](ebd)
 * [EAP: Architecture Specification and Prototype](eap)
 * [PA: Product and Presentation](pa)
